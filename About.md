@@ -10,4 +10,6 @@ I know how to code in [JavaScript](https://www.javascript.com/), [Node.js](https
 
 You can find me online by Kale Ko
 
-I enjoy sitting outside in late fall to early spring, other times it is just too hot
+I enjoy sitting by streams and listening to the water and the bird
+
+My favorite weather is 60 with a slight breeze
