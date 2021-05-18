@@ -1,4 +1,4 @@
-# Welcome to my about page!
+## Welcome to my about page!
 
 Hello, my name is Kale and I have a passion for coding and robotics.
 
