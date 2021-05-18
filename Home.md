@@ -1,0 +1,1 @@
+*Welcome to my all about me, I recommend starting on the [about page](https://github.com/Kale-Ko/Kale-Ko/wiki/about)*
