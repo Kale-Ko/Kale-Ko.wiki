@@ -1,5 +1,7 @@
 # Welcome to my self overview, essential an all about me!
 
-I am a kid with a passion for coding and robotics
+Hello, my name is Kale and I have a passion for coding and robotics.
 
-I started "coding" on [scratch](https://scratch.mit.edu/) in March of 2018. I did that for a very long time before eventually learning [JavaScript](https://www.javascript.com/) in August of 2020. Then I made my first website in September and it flew off from there. I made tons of small projects, then in December, I made a game in [Unity](https://unity.com/). In January of 2021, I learned [Java](https://www.java.com/) and then made a [console game](https://github.com/Kale-Ko/Produce-Man) in February. In March, I redid [my website](https://kaleko.herokuapp.com/) and moved from static Html to my own web server, and then in April, I published my first npm package, a [yaml parser](https://www.npmjs.com/package/super-yaml-parser). And I am still working on everything, with more to come soon.
+In my free time, I love to code and play Minecraft.
+
+I know how to code in [JavaScript](https://www.javascript.com/), [Node.js](https://nodejs.org/), [TypeScript](https://www.typescriptlang.org/), [Java](https://www.java.com/), [HTML](https://developer.mozilla.org/en-US/docs/Web/HTML), [CSS](https://www.w3.org/Style/CSS/Overview.en.html), [C#](https://docs.microsoft.com/en-us/dotnet/csharp/), [Lua](https://www.lua.org/), [Markdown](https://www.markdownguide.org/), and [Powershell](https://docs.microsoft.com/en-us/powershell/)
