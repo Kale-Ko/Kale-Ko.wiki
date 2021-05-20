@@ -8,7 +8,7 @@ In my free time, I love to code and sometimes play Minecraft.
 
 I know how to code in [JavaScript](https://www.javascript.com/), [Node.js](https://nodejs.org/), [TypeScript](https://www.typescriptlang.org/), [Java](https://www.java.com/), [HTML](https://developer.mozilla.org/en-US/docs/Web/HTML), [CSS](https://www.w3.org/Style/CSS/Overview.en.html), [C#](https://docs.microsoft.com/en-us/dotnet/csharp/), [Lua](https://www.lua.org/), and [Markdown](https://www.markdownguide.org/)
 
-You can find me online by Kale Ko
+You can find me online by Kale Ko with [this](https://github.com/Kale-Ko/Kale-Ko/raw/master/Files/logo.png) as my profile photo
 
 I enjoy sitting by small rivers and listening to the water and the birds
 
