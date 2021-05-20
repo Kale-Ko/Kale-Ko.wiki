@@ -10,6 +10,6 @@ I know how to code in [JavaScript](https://www.javascript.com/), [Node.js](https
 
 You can find me online by Kale Ko
 
-I enjoy sitting by streams and listening to the water and the bird
+I enjoy sitting by small rivers and listening to the water and the birds
 
 My favorite weather is 60 with a slight breeze
